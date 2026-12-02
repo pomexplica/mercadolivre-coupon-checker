@@ -1,6 +1,6 @@
 # Mercado Livre & Amazon BR Coupon Code Checker
 
-Coupon sites list hundreds of Mercado Livre and Amazon Brazil codes, and many of them are dead, expired or just "click the link" bait. **This Actor checks each code live on a real account**, the same way you would type it in the store's coupon box ("Inserir código" on Mercado Livre, "Cupom de desconto" at the Amazon checkout), and tells you if it works.
+Coupon sites list hundreds of Mercado Livre and Amazon Brazil codes, and many of them are dead, expired or just "click the link" bait. **This Actor checks each code live in the store's own coupon box**, the same way you would type it in the store's coupon box ("Inserir código" on Mercado Livre, "Cupom de desconto" at the Amazon checkout), and tells you if it works.
 
 **[Run it on Apify](https://apify.com/pomlabs/mercadolivre-coupon-checker?utm_source=github&utm_medium=readme&utm_campaign=mercadolivre-coupon-checker)**: no install, no login, free credit on a new Apify account.
 
